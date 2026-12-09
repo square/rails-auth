@@ -6,11 +6,13 @@ workflows:
     '.github/workflows/jruby.yml':
         - 'actions/checkout@v4.4.0'
         - 'actions/setup-java@v2.5.2'
-        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'ruby/setup-ruby@v1.348.0'
     '.github/workflows/mri.yml':
         - 'actions/checkout@v4.4.0'
         - 'ruby/setup-ruby@v1.348.0'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v4.4.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v4.4.0':
         ref: 'v4.4.0'
