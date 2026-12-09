@@ -16,14 +16,14 @@ jobs:
           - jruby-9.4
 
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v4.4.0
     - name: Set up Java
-      uses: actions/setup-java@v2
+      uses: actions/setup-java@v2.5.2
       with:
         distribution: temurin
         java-version: 8
     - name: Set up Ruby
-      uses: ruby/setup-ruby@v1
+      uses: ruby/setup-ruby@v1.348.0
       with:
         bundler-cache: true
         ruby-version: jruby
